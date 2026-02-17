@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/resources">
+        <file>images/book.jpg</file>
+        <file>images/odunc_al.jpg</file>
+        <file>images/odunc_ver.jpg</file>
+        <file>images/user.jpg</file>
+    </qresource>
+</RCC>

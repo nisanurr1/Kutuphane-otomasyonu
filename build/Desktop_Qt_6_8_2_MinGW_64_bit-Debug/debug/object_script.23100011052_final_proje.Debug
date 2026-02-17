@@ -1,0 +1,12 @@
+debug/kitap_islemleri_ekrani.o
+debug/main.o
+debug/mainwindow.o
+debug/odunc_alma_islemleri.o
+debug/odunc_teslim_etme_islemleri.o
+debug/uye_islemleri_ekrani.o
+debug/qrc_Resources.o
+debug/moc_kitap_islemleri_ekrani.o
+debug/moc_mainwindow.o
+debug/moc_odunc_alma_islemleri.o
+debug/moc_odunc_teslim_etme_islemleri.o
+debug/moc_uye_islemleri_ekrani.o

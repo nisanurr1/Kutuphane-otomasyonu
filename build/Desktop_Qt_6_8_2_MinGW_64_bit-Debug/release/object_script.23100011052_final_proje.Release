@@ -1,0 +1,12 @@
+release/kitap_islemleri_ekrani.o
+release/main.o
+release/mainwindow.o
+release/odunc_alma_islemleri.o
+release/odunc_teslim_etme_islemleri.o
+release/uye_islemleri_ekrani.o
+release/qrc_Resources.o
+release/moc_kitap_islemleri_ekrani.o
+release/moc_mainwindow.o
+release/moc_odunc_alma_islemleri.o
+release/moc_odunc_teslim_etme_islemleri.o
+release/moc_uye_islemleri_ekrani.o
